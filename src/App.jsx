@@ -16,6 +16,9 @@ import g3 from './assets/g3.png';
 import g4 from './assets/g4.png';
 import g5 from './assets/g5.png';
 import g6 from './assets/g6.png';
+import g7 from './assets/g7.png';
+import g8 from './assets/g8.png';
+import g9 from './assets/g9.png';
 import eventsBg from './assets/events_bg.png';
 import socialInsta from './assets/social_insta.png';
 import album1 from './assets/album1.png';
@@ -265,19 +268,28 @@ const App = () => {
 
         <div className="gallery-grid-mosaic reveal">
            <div className="mosaic-col col-1">
-              <div className="mosaic-item vertical">
+              <div className="mosaic-item">
                  <img src={g1} alt="Gallery 1" />
+              </div>
+              <div className="mosaic-item vertical">
+                 <img src={g7} alt="Gallery 7" />
               </div>
            </div>
            <div className="mosaic-col col-2">
-              <div className="mosaic-item">
+              <div className="mosaic-item vertical">
                  <img src={g2} alt="Gallery 2" />
               </div>
               <div className="mosaic-item">
                  <img src={g3} alt="Gallery 3" />
               </div>
+              <div className="mosaic-item">
+                 <img src={g8} alt="Gallery 8" />
+              </div>
            </div>
            <div className="mosaic-col col-3">
+              <div className="mosaic-item vertical">
+                 <img src={g9} alt="Gallery 9" />
+              </div>
               <div className="mosaic-item vertical">
                  <img src={g6} alt="Gallery 6" />
               </div>
